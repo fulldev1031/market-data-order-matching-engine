@@ -151,7 +151,3 @@ Contributions are welcome! Feel free to submit pull requests for new features, o
 5. Create a new Pull Request
 
 !
-
----
-
-This `README.md` provides a detailed overview, from installation and usage to the structure and goals of the project. It also includes instructions on building, running tests, and contributing, which should be helpful for anyone interacting with the project.
